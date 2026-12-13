@@ -107,6 +107,26 @@ Safety features to design in:
 - Clear warning on the unit: never drink seawater or mix it with fresh water.
 - No sharp edges or pinch points, since it is pumped for hours by tired hands.
 
+## Salt build-up and cleaning
+
+Salt collects on the RO membrane, not on the 0.2 µm filter, so the cleaning design centres on the membrane. The membrane holds back about 98.6% of the salt, and that salt stays on its seawater side. The 0.2 µm filter sits after the membrane and only sees fresh water at 500 mg/L or less. Dissolved salt also passes straight through a 0.2 µm filter, so it cannot clog it while wet.
+
+Salt blocks the unit in three ways:
+
+| Where | How it blocks | Design response |
+| --- | --- | --- |
+| Membrane surface during pumping | Salty layer builds up where water leaves the seawater stream; at high recovery, calcium salts (scale) can form | Crossflow: the brine stream sweeps the membrane on every stroke. Fixed low recovery of about 10% **\[GUESS\]**, set by the energy recovery ratio. At 10%, brine is about 39 g/L, about a tenth of the point where table salt crystallises (about 360 g/L) |
+| Inside the unit after use | Seawater left inside dries out and leaves salt crystals that jam valves and can tear the membrane | Flush after each session: a flush valve sends 100 to 200 mL of the unit's own fresh water back through the membrane **\[GUESS\]**. Then cap the hoses so the membrane stays wet |
+| Pre-filter on the intake | Plankton, sand and oil build up on the mesh | Floating pre-filter that rinses by shaking in the sea; one spare mesh in the kit **\[GUESS\]** |
+
+How the user knows it is time to clean:
+
+- A pop-up pressure pin on the pump shows red when the pressure gets too high, which means the membrane is fouling **\[GUESS\]**.
+- Lever force rising for the same output is the same warning, written on the picture card.
+- If a flush does not bring the pin back to green, the salt indicator and output rate tell the user whether the unit still makes safe water.
+
+The 0.2 µm filter is drained and capped with the rest of the unit after each session, so no water dries inside it.
+
 ## SOLAS and LSA Code rules
 
 Under SOLAS Chapter III, the IMO's LSA Code lets a manually powered reverse osmosis desalinator replace part of the stored water, as long as it makes that amount within 2 days. To be sold for ships, Noah needs type approval from a flag state, such as the US Coast Guard approval the Katadyn Survivor 06 holds.
