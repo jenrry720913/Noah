@@ -1,0 +1,19 @@
+# Noah: emergency hand-pumped seawater purifier
+
+Backup of the Noah project's working documents.
+
+Goal: a small hand-pumped reverse osmosis purifier for 1 to 4 survivors in a liferaft or small boat, usable by people who are cold, injured and exhausted.
+
+## Decisions so far (2026-12-13)
+
+- Hand pump only (reverse osmosis with energy recovery).
+- Sized for 1 to 4 people.
+- Water ration 40% below the daily requirement (baseline still to be agreed, see docs).
+- 0.2 µm bacteria filter on the fresh-water outlet is the design standard.
+
+## Contents
+
+- `docs/concept-spec.md`: concept spec (live version: https://claude.ai/artifact/BH3SGBwTBSDzPHN6gRgrBd)
+- `docs/desalination-methods-compared.md`: methods comparison (live version: https://claude.ai/artifact/68UjSEkG7icWVfAnDfiJf9)
+
+The live docs are the source of truth; these files are dated snapshots.
