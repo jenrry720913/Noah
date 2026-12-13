@@ -54,12 +54,12 @@ Pump effort targets to test with real users:
 - A weakened adult can pump for 10 to 15 minutes, rest, and repeat, without losing the water already made **\[GUESS\]**.
 - Stroke rate of about 30 to 40 per minute; the IMPA-listed lifeboat unit uses 40 **\[GUESS\]**.
 - Effort tested on people with reduced grip strength, not only fit adults **\[GUESS\]**.
-- Intake hose with a floating pre-filter; output into a marked cup so the 1.5 L ration can be measured.
+- Intake hose with a floating pre-filter; fresh water runs through a short outlet tube straight into a drinking bottle, which screws or clips onto the outlet so no water is spilled in a moving raft \[GUESS\].
 - Other methods (solar still, chemical kit, electric RO) are out of scope for this version.
 
 ## Size, weight and packaging
 
-Noah should weigh 1 kg or less and pack to about 1 L in volume **\[GUESS\]**, small enough for a grab bag or a small liferaft's equipment pack. The LSA Code asks that lifeboat equipment be "as small and light as possible" and packed compactly.
+Noah must stay small: it should weigh 1 kg or less and pack to about 1 L in volume **\[GUESS\]**, small enough for a grab bag or a small liferaft's equipment pack. The LSA Code asks that lifeboat equipment be "as small and light as possible" and packed compactly.
 
 | Item | Target | Basis |
 | --- | --- | --- |
@@ -70,6 +70,8 @@ Noah should weigh 1 kg or less and pack to about 1 L in volume **\[GUESS\]**, sm
 | Packaging | Sealed, watertight, with a lanyard to tie it to the raft | **\[GUESS\]** |
 | Shelf life | 5 years between services | **\[GUESS\]**; needs a membrane preservative |
 | Instructions | Picture card on the unit, no reading needed | **\[GUESS\]** |
+
+Survivors collect the water in a bottle. The kit includes one 1 L bottle marked every 100 mL, with a neck that fits the outlet; a standard PET bottle neck also fits, so any bottle on board can be used **\[GUESS\]**.
 
 ## Materials
 
