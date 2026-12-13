@@ -4,7 +4,7 @@ Dec 13, 2026 · @Jian-You
 
 ## Purpose and scope
 
-Noah is a small hand-pumped seawater purifier for 1 to 4 survivors, sized to give each person 60% of daily survival water and designed to be worked by people who are cold, injured and exhausted after an accident. This version sets targets for users, output, pump effort, size, materials, standards and lifeboat rules.
+Noah is a small hand-pumped seawater purifier for 1 to 4 survivors, sized to give each person 2 L of fresh water a day and designed to be worked by people who are cold, injured and exhausted after an accident. This version sets targets for users, output, pump effort, size, materials, standards and lifeboat rules.
 
 Items marked **\[GUESS\]** are working assumptions to confirm or change. Everything else is taken from the cited sources at the end.
 
@@ -23,16 +23,16 @@ The user is a survivor in a small liferaft or boat, alone or with up to 3 others
 
 ## Water need and output target
 
-Noah should make at least 1 L of fresh water per hour **\[GUESS\]**, which gives 4 people 1.5 L each per day with 6 hours of pumping shared between them, about 1.5 hours each.
+The daily target is 2 L of fresh water per person. At 1 L per hour **\[GUESS\]**, that is 2 hours of pumping per person per day, so 4 people share 8 hours.
 
-The Sphere humanitarian standard puts survival intake (drinking plus food) at 2.5 to 3 L per person per day. Noah is sized for 40% less than the lower figure: 1.5 L per person per day. This is still above the LSA Code minimum for a liferaft, where a manual desalinator may replace 1 L per person made within 2 days.
+The Sphere humanitarian standard puts survival intake (drinking plus food) at 2.5 to 3 L per person per day, so 2 L is 20% below the lower figure. It is well above the LSA Code minimum for a liferaft, where a manual desalinator may replace 1 L per person made within 2 days.
 
-| People | Water per day (1.5 L each) | Pumping per day at 1 L/h | Pumping per person |
+| People | Water per day (2 L each) | Pumping per day at 1 L/h | Pumping per person |
 | --- | --- | --- | --- |
-| 1 | 1.5 L | 1.5 h | 1.5 h |
-| 2 | 3 L | 3 h | 1.5 h |
-| 3 | 4.5 L | 4.5 h | 1.5 h |
-| 4 | 6 L | 6 h | 1.5 h |
+| 1 | 2 L | 2 h | 2 h |
+| 2 | 4 L | 4 h | 2 h |
+| 3 | 6 L | 6 h | 2 h |
+| 4 | 8 L | 8 h | 2 h |
 
 Each person pumps about the same time whatever the group size, so a lone survivor is not worse off. The smallest product on the market today, the Katadyn Survivor 06, makes about 0.84 L/h and weighs 1.13 kg, so Noah's targets of more output at less weight are ambitious **\[GUESS\]**.
 

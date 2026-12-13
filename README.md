@@ -8,7 +8,7 @@ Goal: a small hand-pumped reverse osmosis purifier for 1 to 4 survivors in a lif
 
 - Hand pump only (reverse osmosis with energy recovery).
 - Sized for 1 to 4 people.
-- Water ration 40% below the daily requirement (baseline still to be agreed, see docs).
+- Daily target 2 L of fresh water per person.
 - 0.2 µm bacteria filter on the fresh-water outlet is the design standard.
 - Design must handle salt build-up: crossflow at ~10% recovery, fresh-water flush valve, pressure warning pin.
 
