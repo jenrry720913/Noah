@@ -16,4 +16,6 @@ Goal: a small hand-pumped reverse osmosis purifier for 1 to 4 survivors in a lif
 - `docs/concept-spec.md`: concept spec (live version: https://claude.ai/artifact/BH3SGBwTBSDzPHN6gRgrBd)
 - `docs/desalination-methods-compared.md`: methods comparison (live version: https://claude.ai/artifact/68UjSEkG7icWVfAnDfiJf9)
 
+- `blueprints/noah-p0-blueprint.dc.html`: P0 prototype blueprint source (live version: https://claude.ai/artifact/WTAUTogzjaiXq5zH18ZM9i)
+
 The live docs are the source of truth; these files are dated snapshots.

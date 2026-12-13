@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Noah P0 prototype blueprint</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#9fd3ff}a:hover{color:#fff}
+.mono{font-family:'IBM Plex Mono',monospace}
+</style>
+</helmet>
+<div style="width: 1600px; height: 1000px; box-sizing: border-box; padding: 36px 40px; background: #0E3A63; color: #EAF3FB; font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(234,243,251,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,243,251,0.06) 1px, transparent 1px); background-size: 20px 20px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #EAF3FB; padding-bottom: 12px">
+<div>
+<h1 style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: 0.5px">Noah P0: hand-pump seawater purifier</h1>
+<p class="mono" style="margin: 6px 0 0; font-size: 14px; color: #B9D3EA">Section view, side. 1 to 4 survivors, about 1 L/h target. Not to scale where noted.</p>
+</div>
+<div class="mono" style="font-size: 13px; color: #B9D3EA; text-align: right">DWG NOAH-P0-001 · Rev A · 2026-12-13</div>
+</div>
+<div style="display: flex; gap: 32px; flex-grow: 1; min-height: 0">
+<div style="width: 1000px; flex-shrink: 0">
+<svg role="img" aria-label="Side section view of the Noah hand-pump purifier showing lever, pump cylinder, membrane, 0.2 micron filter, hoses and flow paths" width="1000" height="760" viewBox="0 0 1000 760" style="display: block; font-family: 'IBM Plex Mono', monospace">
+<path d="M0 650 q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#7FD3FF" stroke-width="2"></path>
+<text x="300" y="680" fill="#7FD3FF" font-size="14">SEA</text>
+<rect x="150" y="300" width="600" height="240" rx="14" fill="rgba(234,243,251,0.04)" stroke="#EAF3FB" stroke-width="2.5"></rect>
+<rect x="200" y="310" width="100" height="220" rx="6" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<rect x="206" y="372" width="88" height="22" fill="#EAF3FB" opacity="0.85"></rect>
+<rect x="206" y="470" width="88" height="56" fill="none" stroke="#F28C28" stroke-width="1.5" stroke-dasharray="4 3"></rect>
+<text x="210" y="500" fill="#F28C28" font-size="11">ERD</text>
+<line x1="250" y1="221" x2="250" y2="372" stroke="#EAF3FB" stroke-width="5"></line>
+<line x1="720" y1="290" x2="110" y2="200" stroke="#F28C28" stroke-width="8" stroke-linecap="round"></line>
+<line x1="110" y1="200" x2="190" y2="212" stroke="#F28C28" stroke-width="22" stroke-linecap="round"></line>
+<circle cx="250" cy="221" r="7" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2.5"></circle>
+<line x1="720" y1="290" x2="720" y2="300" stroke="#EAF3FB" stroke-width="4"></line>
+<circle cx="720" cy="290" r="9" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2.5"></circle>
+<path d="M180 520 h-16 v-16" fill="none" stroke="#EAF3FB" stroke-width="2"></path>
+<rect x="330" y="440" width="310" height="80" rx="10" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<path d="M350 450 l30 60 M390 450 l30 60 M430 450 l30 60 M470 450 l30 60 M510 450 l30 60 M550 450 l30 60 M590 450 l30 60" stroke="#EAF3FB" stroke-width="1" opacity="0.4"></path>
+<rect x="650" y="320" width="70" height="95" rx="8" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<path d="M660 335 h50 M660 350 h50 M660 365 h50 M660 380 h50 M660 395 h50" stroke="#EAF3FB" stroke-width="1" opacity="0.5"></path>
+<path d="M150 470 H200" stroke="#7FD3FF" stroke-width="3"></path>
+<path d="M150 470 C 100 470, 70 540, 70 640" fill="none" stroke="#7FD3FF" stroke-width="5"></path>
+<ellipse cx="70" cy="648" rx="34" ry="12" fill="#0E3A63" stroke="#7FD3FF" stroke-width="2.5"></ellipse>
+<path d="M300 480 H330" stroke="#7FD3FF" stroke-width="3" stroke-dasharray="7 4"></path>
+<path d="M640 505 H662 V535 H270 V526" fill="none" stroke="#F28C28" stroke-width="3" stroke-dasharray="7 4"></path>
+<path d="M200 515 H150 C 120 515, 130 600, 130 700" fill="none" stroke="#F28C28" stroke-width="4" stroke-dasharray="7 4"></path>
+<path d="M480 440 V400 H650" fill="none" stroke="#FFFFFF" stroke-width="3"></path>
+<circle cx="560" cy="400" r="13" fill="#0E3A63" stroke="#FFFFFF" stroke-width="2.5"></circle>
+<circle cx="560" cy="400" r="5" fill="#7FD3FF"></circle>
+<path d="M720 350 H782" stroke="#FFFFFF" stroke-width="3"></path>
+<path d="M782 350 v14" stroke="#FFFFFF" stroke-width="3"></path>
+<path d="M782 372 v8 M782 388 v8" stroke="#FFFFFF" stroke-width="2"></path>
+<path d="M745 410 L755 500 H810 L820 410" fill="none" stroke="#EAF3FB" stroke-width="2"></path>
+<path d="M752 440 h10 M754 460 h10 M756 480 h10" stroke="#EAF3FB" stroke-width="1.5"></path>
+<text x="770" y="525" fill="#B9D3EA" font-size="11">cup, marked 100 mL</text>
+<circle cx="735" cy="528" r="7" fill="none" stroke="#EAF3FB" stroke-width="2"></circle>
+<g stroke="#B9D3EA" stroke-width="1" fill="none">
+<path d="M150 548 V592 M750 548 V592 M150 580 H750"></path>
+<path d="M150 580 l10 -4 v8 z M750 580 l-10 -4 v8 z" fill="#B9D3EA"></path>
+<path d="M880 300 H940 M880 540 H940 M928 300 V540"></path>
+<path d="M928 300 l-4 10 h8 z M928 540 l-4 -10 h8 z" fill="#B9D3EA"></path>
+</g>
+<text x="420" y="572" fill="#EAF3FB" font-size="14">200 mm</text>
+<text x="938" y="424" fill="#EAF3FB" font-size="14">80</text>
+<text x="938" y="442" fill="#EAF3FB" font-size="14">mm</text>
+<text x="470" y="604" fill="#B9D3EA" font-size="13">Depth 60 mm · mass target ≤ 1 kg</text>
+<g stroke="#EAF3FB" stroke-width="1" fill="none" opacity="0.8">
+<path d="M98 150 L120 196"></path>
+<path d="M780 242 L726 284"></path>
+<path d="M60 352 L206 385"></path>
+<path d="M60 420 L196 468"></path>
+<path d="M330 655 L450 515"></path>
+<path d="M520 352 L550 392"></path>
+<path d="M840 262 L722 335"></path>
+<path d="M866 462 L822 440"></path>
+<path d="M210 610 L200 522"></path>
+<path d="M190 720 L102 652"></path>
+<path d="M820 600 L740 534"></path>
+</g>
+<g font-size="15" font-weight="600" text-anchor="middle">
+<circle cx="90" cy="134" r="16" fill="#EAF3FB"></circle><text x="90" y="139" fill="#0E3A63">1</text>
+<circle cx="796" cy="230" r="16" fill="#EAF3FB"></circle><text x="796" y="235" fill="#0E3A63">2</text>
+<circle cx="44" cy="348" r="16" fill="#EAF3FB"></circle><text x="44" y="353" fill="#0E3A63">3</text>
+<circle cx="44" cy="414" r="16" fill="#EAF3FB"></circle><text x="44" y="419" fill="#0E3A63">4</text>
+<circle cx="320" cy="670" r="16" fill="#EAF3FB"></circle><text x="320" y="675" fill="#0E3A63">5</text>
+<circle cx="508" cy="338" r="16" fill="#EAF3FB"></circle><text x="508" y="343" fill="#0E3A63">6</text>
+<circle cx="852" cy="250" r="16" fill="#EAF3FB"></circle><text x="852" y="255" fill="#0E3A63">7</text>
+<circle cx="878" cy="474" r="16" fill="#EAF3FB"></circle><text x="878" y="479" fill="#0E3A63">8</text>
+<circle cx="214" cy="626" r="16" fill="#EAF3FB"></circle><text x="214" y="631" fill="#0E3A63">9</text>
+<circle cx="204" cy="732" r="16" fill="#EAF3FB"></circle><text x="204" y="737" fill="#0E3A63">10</text>
+<circle cx="836" cy="612" r="16" fill="#EAF3FB"></circle><text x="836" y="617" fill="#0E3A63">11</text>
+</g>
+<g font-size="13">
+<line x1="560" y1="680" x2="600" y2="680" stroke="#7FD3FF" stroke-width="4"></line><text x="610" y="685" fill="#EAF3FB">Seawater in</text>
+<line x1="560" y1="704" x2="600" y2="704" stroke="#7FD3FF" stroke-width="3" stroke-dasharray="7 4"></line><text x="610" y="709" fill="#EAF3FB">Pressurised seawater</text>
+<line x1="780" y1="680" x2="820" y2="680" stroke="#F28C28" stroke-width="3" stroke-dasharray="7 4"></line><text x="830" y="685" fill="#EAF3FB">Brine out</text>
+<line x1="780" y1="704" x2="820" y2="704" stroke="#FFFFFF" stroke-width="3"></line><text x="830" y="709" fill="#EAF3FB">Fresh water</text>
+<rect x="560" y="722" width="40" height="10" fill="#F28C28"></rect><text x="610" y="732" fill="#EAF3FB">High-visibility orange parts</text>
+</g>
+</svg>
+</div>
+<div style="flex-grow: 1; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div>
+<h2 style="margin: 0 0 8px; font-size: 18px; font-weight: 700; letter-spacing: 1px">PARTS</h2>
+<table class="mono" style="width: 100%; border-collapse: collapse; font-size: 12.5px; line-height: 1.35">
+<tbody>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; width: 26px; vertical-align: top">1</td><td style="padding: 4px 0">Glove-size grip, foam-covered, orange</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">2</td><td style="padding: 4px 0">Folding lever on pivot, long arm for low hand force (about 100 N)</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">3</td><td style="padding: 4px 0">Pump cylinder, piston and energy recovery chamber (ERD) that reuses brine pressure</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">4</td><td style="padding: 4px 0">Intake check valve</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">5</td><td style="padding: 4px 0">Seawater RO membrane cartridge, salt rejection ≥ 98.6%</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">6</td><td style="padding: 4px 0">Salt indicator window: turns colour if the membrane leaks</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">7</td><td style="padding: 4px 0">0.2 µm bacteria filter cartridge (standard), replaceable</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">8</td><td style="padding: 4px 0">Outlet nozzle into a marked 100 mL cup</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">9</td><td style="padding: 4px 0">Brine outlet hose, back to the sea; knee or foot brace plate</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">10</td><td style="padding: 4px 0">Floating coarse pre-filter on the intake hose</td></tr>
+<tr><td style="padding: 4px 8px 4px 0; vertical-align: top">11</td><td style="padding: 4px 0">Lanyard eye to tie the unit to the raft</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h2 style="margin: 0 0 8px; font-size: 18px; font-weight: 700; letter-spacing: 1px">HOW IT WORKS</h2>
+<ol class="mono" style="margin: 0; padding-left: 20px; font-size: 12.5px; line-height: 1.45; display: flex; flex-direction: column; gap: 4px">
+<li>Drop the intake float in the sea and tie the lanyard.</li>
+<li>Pump the lever: the piston pushes seawater into the membrane.</li>
+<li>Fresh water passes the salt indicator and the 0.2 µm filter into the cup.</li>
+<li>Brine returns through the ERD, giving back pressure, then out to sea.</li>
+</ol>
+</div>
+<div>
+<h2 style="margin: 0 0 8px; font-size: 18px; font-weight: 700; letter-spacing: 1px">TARGETS</h2>
+<div class="mono" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; font-size: 12.5px">
+<div>Output ≥ 1 L/h</div><div>Mass ≤ 1 kg</div>
+<div>1.5 L/person/day*</div><div>Sessions 10–15 min</div>
+<div>Fresh water ≤ 500 mg/L</div><div>Store −30 to +65 °C</div>
+</div>
+<p class="mono" style="margin: 8px 0 0; font-size: 11.5px; color: #B9D3EA">*Or 0.9 L: not yet decided. All sizes are first guesses for a test prototype.</p>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
