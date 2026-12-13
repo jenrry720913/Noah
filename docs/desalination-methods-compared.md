@@ -4,13 +4,13 @@ Dec 13, 2026 · @Jian-You
 
 ## Summary
 
-The first design is a small hand-pumped reverse osmosis (RO) desalinator for 1 to 4 people, making about 3.6 L a day. It must be workable by survivors who are injured, cold, seasick or exhausted, so low force per stroke and short shifts matter more than speed. SOLAS rules already let a hand-pumped RO unit replace up to 2 of the 3 litres of stored water per person. Passive methods (forward osmosis bags, solar stills) stay as optional backups; chemical kits are ruled out.
+The first design is a small hand-pumped reverse osmosis (RO) desalinator for 1 to 4 people, making 2 L per person per day, up to 8 L a day. It must be workable by survivors who are injured, cold, seasick or exhausted, so low force per stroke and short shifts matter more than speed. SOLAS rules already let a hand-pumped RO unit replace up to 2 of the 3 litres of stored water per person. Passive methods (forward osmosis bags, solar stills) stay as optional backups; chemical kits are ruled out.
 
 Figures marked *(guess)* are my estimates, not from a source.
 
 ## Water needs and design assumptions
 
-The design ration is 0.9 L per person per day, 40% below a comfortable 1.5 L, for 1 to 4 people. A resting adult loses at least about 1.2 L a day in ideal conditions, and more in heat ([Crisis Medicine](https://www.crisis-medicine.com/how-long-can-a-human-survive-adrift-at-sea/)).
+The design target is 2 L per person per day for 1 to 4 people. That is above the \~1.2 L a resting adult loses in ideal conditions, leaving margin for heat and sweating ([Crisis Medicine](https://www.crisis-medicine.com/how-long-can-a-human-survive-adrift-at-sea/)).
 
 | Item | Value | Basis |
 | --- | --- | --- |
@@ -18,18 +18,18 @@ The design ration is 0.9 L per person per day, 40% below a comfortable 1.5 L, fo
 | SOLAS lifeboat stored water | 3 L/person total | [LSA Code summary](https://merchantmarinehub.blogspot.com/2025/09/lifeboat-vs-life-raft-provisions-solas.html) |
 | Water a manual RO unit may replace | up to 2 L/person, if it makes that in 2 days | [LSA Code summary](https://merchantmarinehub.blogspot.com/2025/09/lifeboat-vs-life-raft-provisions-solas.html) |
 | Design crew size | 1 to 4 people | Jian-You |
-| Design ration | 0.9 L/person/day (40% below 1.5 L) | Jian-You |
-| Design daily output | 0.9 L/day (1 person) to 3.6 L/day (4 people) | 4 × 0.9 L |
-| Design pump rate | \~1 L/h *(guess)* | 3.6 h of pumping a day for 4 people, under 1 h each |
+| Design water target | 2 L/person/day | Jian-You |
+| Design daily output | 2 L/day (1 person) to 8 L/day (4 people) | 4 × 2 L |
+| Design pump rate | *\~1 L/h, all daily water made within 8 h* | Jian-You: 8 L for 4 people in 8 h, about 2 h each |
 | Sustainable effort of a weakened survivor | \~20–40 W in 10–15 min bouts *(guess)* | to verify against ergonomics data |
 
-The 0.9 L ration is below the \~1.2 L minimum loss, so it slows dehydration rather than stopping it. That is acceptable for short-term survival, but should be stated on the product. The SOLAS figures come from a secondary summary and should be checked against the official LSA Code.
+The SOLAS figures come from a secondary summary and should be checked against the official LSA Code.
 
 The SOLAS figures come from a secondary summary and should be checked against the official LSA Code before any certification work.
 
 ## Comparison of methods
 
-Only manual RO meets the 3.6 L/day design target for 4 people with one unit; every passive method makes under 2 L/day per unit.
+Only manual RO meets the 8 L/day design target for 4 people with one unit; every passive method makes under 2 L/day per unit.
 
 | Method (example) | Output | Power or effort | Weight / packed size | Cost (USD) | Shelf life | Reliability at sea |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,16 +56,16 @@ Rain catching is free and should be part of any kit, but it cannot be planned on
 
 ## Recommendation for the first design
 
-Build a compact hand-pumped RO unit for 1 to 4 people at about 1 L/h, sized between the Survivor 06 (\~0.5 L/h, 1.13 kg) and the Survivor 35 (4.5 L/h, 3.2 kg). At 0.5 L/h, 4 people would need over 7 h of pumping a day, too much for weakened survivors; at 1 L/h it is about 3.6 h, under 1 h each.
+Build a compact hand-pumped RO unit for 1 to 4 people at about 1 L/h, so a full day's water (up to 8 L for 4 people) is made within 8 hours of pumping. It sits between the Survivor 06 (\~0.5 L/h, 1.13 kg), which would need 16 h, and the Survivor 35 (4.5 L/h, 3.2 kg). Four people share the 8 h as about 2 h each in short shifts; a solo survivor pumps about 2 h for their 2 L.
 
 Design goals for survivors in poor condition *(guesses to test)*:
 
 1. **Low force per stroke.** An energy recovery piston reuses the pressure in the brine, so each stroke needs far less force. Target a handle force a tired adult can hold for 10–15 minutes.
 2. **Several ways to pump.** A long lever for two hands, a foot or leg mode for someone with injured arms, and a slow-and-steady rhythm rather than fast strokes.
 3. **Usable lying down or one-handed.** Strap or clamp mounting to the boat so the user does not have to brace it.
-4. **Small and light.** Target about 1.5 kg and a packed size similar to a 1 L bottle *(guess)*.
+4. **Small and light.** Keep the device as small as possible: handheld, target about 1 kg or less and about 20 × 8 × 6 cm, as in the concept spec *(guess)*.
 5. **Ready on day one.** A sealed, pre-preserved membrane with a 5-year shelf life, a pre-filter against plankton and oil, and no setup beyond dropping the intake hose in the sea.
-6. **Simple feedback.** A visible output cup and a salt indicator so users know the water is safe and how much they have made.
+6. **Simple feedback.** Water goes straight into a bottle. The outlet (after the 0.2 µm filter) screws onto a standard drink bottle neck \*(28 mm PCO is the most common size, to confirm)\*, so survivors collect and keep the water without spilling it in waves. A clear bottle with marked levels shows how much they have made, and a salt indicator shows the water is safe.
 
 **Bacteria barrier: 0.2 µm filter stage (required, standard rating).** The system includes a 0.2 µm filter on the fresh water outlet, after the RO membrane, so no bacteria reach the drinking water. It is a second barrier if a membrane or seal leaks, and adds little pumping effort there. It does not stop viruses; the RO membrane still does that.
 
@@ -77,7 +77,7 @@ A few forward osmosis bags remain a sensible add-on for a solo survivor too weak
 - [ ] Lifeboat (rigid, enclosed) or life raft, or both?
 - [ ] Target retail price per unit?
 - [ ] Is SOLAS / USCG approval a goal, or is this for leisure sailors first?
-- [ ] Is 1 L/h fast enough, or should it be even lighter and slower?
+- [ ] Can a weakened survivor pump about 2 h a day in short shifts at 1 L/h?
 
 ## Sources
 
