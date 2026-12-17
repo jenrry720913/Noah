@@ -15,7 +15,7 @@ a{color:#9fd3ff}a:hover{color:#fff}
 .mono{font-family:'IBM Plex Mono',monospace}
 </style>
 </helmet>
-<div style="width: 1600px; height: 1080px; box-sizing: border-box; padding: 36px 40px; background: #0E3A63; color: #EAF3FB; font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(234,243,251,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,243,251,0.06) 1px, transparent 1px); background-size: 20px 20px">
+<div style="width: 1600px; height: 1360px; box-sizing: border-box; padding: 36px 40px; background: #0E3A63; color: #EAF3FB; font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(234,243,251,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,243,251,0.06) 1px, transparent 1px); background-size: 20px 20px">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #EAF3FB; padding-bottom: 12px">
 <div>
 <h1 style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: 0.5px">Noah P0: hand-pump seawater purifier</h1>
@@ -28,6 +28,7 @@ a{color:#9fd3ff}a:hover{color:#fff}
 <svg role="img" aria-label="Side section view of the Noah hand-pump purifier showing lever, pump cylinder, membrane, 0.2 micron filter, hoses and flow paths" width="1000" height="760" viewBox="0 0 1000 760" style="display: block; font-family: 'IBM Plex Mono', monospace">
 <path d="M0 650 q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#7FD3FF" stroke-width="2"></path>
 <text x="300" y="680" fill="#7FD3FF" font-size="14">SEA</text>
+<text x="400" y="160" fill="#F28C28" font-size="12">P1 change: pivot moves next to the piston for a 6:1 lever, 40 N or less at the grip</text>
 <rect x="150" y="300" width="600" height="240" rx="14" fill="rgba(234,243,251,0.04)" stroke="#EAF3FB" stroke-width="2.5"></rect>
 <rect x="200" y="310" width="100" height="220" rx="6" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
 <rect x="206" y="372" width="88" height="22" fill="#EAF3FB" opacity="0.85"></rect>
@@ -126,7 +127,7 @@ a{color:#9fd3ff}a:hover{color:#fff}
 <table class="mono" style="width: 100%; border-collapse: collapse; font-size: 12.5px; line-height: 1.35">
 <tbody>
 <tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; width: 26px; vertical-align: top">1</td><td style="padding: 4px 0">Glove-size grip, foam-covered, orange</td></tr>
-<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">2</td><td style="padding: 4px 0">Folding lever on pivot, long arm for low hand force (about 100 N)</td></tr>
+<tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">2</td><td style="padding: 4px 0">Folding lever on pivot. P0 ratio about 1.3:1 gives about 100 N at the grip; P1 moves the pivot for about 6:1 and 40 N or less</td></tr>
 <tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">3</td><td style="padding: 4px 0">Pump cylinder, piston and energy recovery chamber (ERD) that reuses brine pressure</td></tr>
 <tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">4</td><td style="padding: 4px 0">Intake check valve</td></tr>
 <tr style="border-bottom: 1px solid rgba(234,243,251,0.25)"><td style="padding: 4px 8px 4px 0; vertical-align: top">5</td><td style="padding: 4px 0">Seawater RO membrane cartridge, salt rejection ≥ 98.6%</td></tr>
@@ -153,12 +154,21 @@ a{color:#9fd3ff}a:hover{color:#fff}
 <li>After use or when pin 13 shows red: open valve 12, pump to flush, then drain and cap.</li>
 </ol>
 </div>
+<div style="border: 1.5px solid #F28C28; padding: 12px 14px">
+<h2 style="margin: 0 0 8px; font-size: 18px; font-weight: 700; letter-spacing: 1px; color: #F28C28">FEASIBILITY</h2>
+<div class="mono" style="font-size: 12.5px; line-height: 1.45; display: flex; flex-direction: column; gap: 6px">
+<div><strong>Pressure.</strong> RO needs about 55 bar. The energy-recovery piston only pressurises the fresh water made (0.42 mL per stroke at 1 L/h), so the piston force is about 130 N with friction instead of about 1,260 N without it.</div>
+<div><strong>Hand force.</strong> At the P0 1.3:1 lever that is about 100 N, too hard for a weak survivor. A 6:1 lever gives about 22 to 35 N with 60 to 90 mm of hand travel.</div>
+<div><strong>Energy.</strong> 5.5 kJ per litre ideal, 11 to 22 kJ with losses: 3 to 6 W at 1 L/h.</div>
+<div><strong>Salt.</strong> At 98.4% rejection the water has about 590 mg/L of salt; at 96% (worst case) about 1,480 mg/L. Target 600 typical, 1,000 worst case.</div>
+</div>
+</div>
 <div>
 <h2 style="margin: 0 0 8px; font-size: 18px; font-weight: 700; letter-spacing: 1px">TARGETS</h2>
 <div class="mono" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; font-size: 12.5px">
 <div>Output ≥ 1 L/h</div><div>Small: ≤ 1 kg, 200×80×60 mm</div>
 <div>2 L/person/day</div><div>Sessions 10–15 min</div>
-<div>Fresh water ≤ 500 mg/L</div><div>Store −30 to +65 °C</div>
+<div>Fresh water ≤ 600 mg/L typ.</div><div>Store −30 to +65 °C</div>
 </div>
 <p class="mono" style="margin: 8px 0 0; font-size: 11.5px; color: #B9D3EA">2 h of pumping per person per day at 1 L/h. All sizes are first guesses for a test prototype.</p>
 </div>
@@ -166,7 +176,7 @@ a{color:#9fd3ff}a:hover{color:#fff}
 </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":1080}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":1360}}'>
 class Component extends DCLogic {
 renderVals() {
 return {};

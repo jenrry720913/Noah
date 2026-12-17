@@ -48,7 +48,7 @@ Noah is used on the soft, moving floor of a liferaft, so nothing in the design p
 
 | Survivor condition | Effect on pumping | Design response |
 | --- | --- | --- |
-| Cold, early hypothermia | Stiff fingers, weak grip | Large handle usable with gloves; low peak force, about 100 N or less **\[GUESS\]** |
+| Cold, early hypothermia | Stiff fingers, weak grip | Large handle usable with gloves; low peak force, 40 N or less at the grip (see Feasibility) **\[GUESS\]** |
 | Dehydration and seasickness | Low stamina, nausea | Short sessions pay off: 10 minutes gives about 170 mL at 1 L/h; no long pressure build-up before water flows **\[GUESS\]** |
 | Injured arm or hand | One usable limb | Body handle in one hand, lever in the other; or clamp the unit on the lap with the thigh strap and pump with the good arm |
 | Shock, fatigue, confusion | Mistakes in setup | 3 steps or fewer from bag to water; parts cannot be fitted wrong; picture card **\[GUESS\]** |
@@ -95,13 +95,13 @@ Every wetted part must survive seawater for years without corroding, rotting or 
 
 ## Safety and drinking water standards
 
-Noah's water should stay under 500 mg/L of dissolved solids **\[GUESS\]**, which means the membrane must reject at least 98.6% of the salt in typical seawater (about 35,000 mg/L, approximate). A unit that rejects only 95% would give about 1,750 mg/L, which the WHO describes as unpalatable.
+Noah's water should stay under 600 mg/L of dissolved solids typically and 1,000 mg/L at worst (revised in Feasibility) **\[GUESS\]**, which means the membrane must reject about 98.4% or more of the salt in typical seawater (about 35,000 mg/L, approximate). A unit that rejects only 95% would give about 1,750 mg/L, which the WHO describes as unpalatable.
 
 The LSA Code says liferaft water must meet international chemical and microbiological standards. The WHO guidelines below are the usual reference.
 
 | Measure | WHO figure | Noah target |
 | --- | --- | --- |
-| Total dissolved solids | Under about 600 mg/L tastes good; over about 1,000 mg/L is increasingly unpalatable; no health limit | 500 mg/L or less **\[GUESS\]** |
+| Total dissolved solids | Under about 600 mg/L tastes good; over about 1,000 mg/L is increasingly unpalatable; no health limit | 600 mg/L typical, 1,000 mg/L worst case **\[GUESS\]** |
 | Chloride | Taste threshold about 200 to 300 mg/L | Under 250 mg/L **\[GUESS\]** |
 | Sodium | Taste threshold about 200 mg/L | Under 200 mg/L **\[GUESS\]** |
 | Boron | Health guideline 2.4 mg/L; can be hard to meet in desalinated water | 2.4 mg/L or less |
@@ -117,7 +117,7 @@ Safety features to design in:
 
 ## Salt build-up and cleaning
 
-Salt collects on the RO membrane, not on the 0.2 µm filter, so the cleaning design centres on the membrane. The membrane holds back about 98.6% of the salt, and that salt stays on its seawater side. The 0.2 µm filter sits after the membrane and only sees fresh water at 500 mg/L or less. Dissolved salt also passes straight through a 0.2 µm filter, so it cannot clog it while wet.
+Salt collects on the RO membrane, not on the 0.2 µm filter, so the cleaning design centres on the membrane. The membrane holds back about 98.6% of the salt, and that salt stays on its seawater side. The 0.2 µm filter sits after the membrane and only sees fresh water at about 600 mg/L or less. Dissolved salt also passes straight through a 0.2 µm filter, so it cannot clog it while wet.
 
 Salt blocks the unit in three ways:
 
@@ -134,6 +134,65 @@ How the user knows it is time to clean:
 - If a flush does not bring the pin back to green, the salt indicator and output rate tell the user whether the unit still makes safe water.
 
 The 0.2 µm filter is drained and capped with the rest of the unit after each session, so no water dries inside it.
+
+## Feasibility: pressure and salt removal
+
+Both make-or-break problems can be solved by hand, but only with an energy-recovery piston and a longer lever than the P0 drawing shows. The fresh water will also be nearer 600 mg/L of salt than the 500 mg/L first targeted. Katadyn’s hand units show the physics works at this size: the Survivor 06 makes 0.89 L/h at 55 bar and 40 strokes per minute, weighs 1.13 kg, and rejects 98.4% of salt on average (96% minimum).
+
+### Pressure: can a weak hand reach 55 bar?
+
+Seawater must be pushed through the RO membrane above its osmotic pressure, about 27 bar (approximate); hand units run at about 55 bar. The 0.2 µm filter needs under 1 bar, so it is not the problem; the membrane is.
+
+The trick is that the hand only has to pressurise the fresh water it makes, not all the seawater. With an energy-recovery (differential) piston, the high-pressure brine pushes on the back of the piston and returns most of the work. Without it, the force is about 10 times higher at 10% recovery.
+
+| Case at 1 L/h, 40 strokes/min | Fresh water per stroke | Force at piston | Hand force at 1.3:1 lever (P0 drawing) | Hand force at 6:1 lever (P1 proposal) |
+| --- | --- | --- | --- | --- |
+| No energy recovery, 10% recovery | 4.2 mL seawater pressurised | about 900 N, plus seal friction | about 970 N: impossible | about 210 N: too hard |
+| Energy-recovery piston, 25 mm stroke | 0.42 mL | about 90 N, about 130 N with friction **\[GUESS\]** | about 100 N: hard for a weak survivor | about 22 N |
+| Energy-recovery piston, 15 mm stroke | 0.42 mL | about 150 N, about 215 N with friction **\[GUESS\]** | about 165 N | about 35 N, 90 mm hand travel |
+
+Force at the piston = 55 bar × the piston’s differential area, sized so each stroke makes 0.42 mL. Hand force = piston force ÷ lever ratio. Friction of +40% is an assumption to test.
+
+**Verdict:** the current target of about 100 N is only met with the P0 lever if the seals are very good, and it is too hard for an injured, cold survivor. Changes for P1:
+
+- Move the lever pivot close to the piston for about a 6:1 ratio, giving 25 to 35 N at the grip with 60 to 90 mm of hand travel **\[GUESS\]**.
+- New target: peak hand force 40 N or less at the grip **\[GUESS\]**.
+- Energy-recovery piston is a must, not an option.
+
+### Energy: how much work per litre?
+
+The ideal work is 55 bar × 1 L = 5.5 kJ per litre of fresh water. With pump and seal losses of 50 to 75% **\[GUESS\]**, the hand puts in about 11 to 22 kJ per litre. At 1 L/h that is 3 to 6 W, well under the 20 to 40 W a weakened adult can keep up in short bouts (estimate to verify). Energy is not the limit; peak force and fatigue in the hand are.
+
+| Target | Pumping time | Average power |
+| --- | --- | --- |
+| 2 L per person, 1 L/h | 2 h per person per day | 3 to 6 W |
+| 8 L for 4 people in 8 h | 8 h shared | 3 to 6 W |
+
+### Salt removal: will the water be drinkable?
+
+Fresh-water salt = seawater salt × (1 − rejection). With 35,000 mg/L seawater (approximate) and 10% recovery, the membrane sees about 37,000 mg/L on average.
+
+| Membrane rejection | Fresh water salt | WHO taste guide |
+| --- | --- | --- |
+| 98.6% (P0 target) | about 520 mg/L | Good (under about 600) |
+| 98.4% (Survivor average) | about 590 mg/L | Good, just |
+| 96% (Survivor minimum) | about 1,480 mg/L | Unpalatable (over about 1,000), but no WHO health limit |
+
+**Verdict:** 500 mg/L is not reliable with today’s small membranes. Change the target to 600 mg/L or less typical and 1,000 mg/L or less worst case, and require a membrane rated at least 98.5% at 55 bar **\[GUESS\]**. Cold water lowers output, so output must be tested at 10 °C too.
+
+Salt build-up on the membrane is handled by crossflow at about 10% recovery and a fresh-water flush after each use (see Salt build-up and cleaning above). The membrane area needed is about 0.07 m² at a typical seawater flux of 12 to 15 L/m² per hour (approximate), which a small spiral-wound element can hold; to confirm with a membrane supplier.
+
+### What this changes
+
+| Item | Was | Now |
+| --- | --- | --- |
+| Peak hand force | About 100 N | 40 N or less at the grip **\[GUESS\]** |
+| Lever ratio | About 1.3:1 (P0) | About 6:1, pivot near the piston |
+| Energy recovery | Assumed | Required |
+| Fresh water salt | 500 mg/L or less | 600 mg/L typical, 1,000 mg/L worst case |
+| Membrane | Seawater RO | Rated at least 98.5% rejection at 55 bar, about 0.07 m² |
+
+Next proof step: a bench test of one membrane and a differential piston at 55 bar, measuring force, output and salt at 10 and 25 °C **\[GUESS\]**.
 
 ## SOLAS and LSA Code rules
 
@@ -170,3 +229,5 @@ The lifeboat text also refers to a separate description of the desalinator in LS
 - [WHO boron fact sheet](https://www.who.int/docs/default-source/wash-documents/wash-chemicals/boron-chemical-fact-sheet.pdf)
 - [Katadyn Survivor 06 product page](https://www.katadyngroup.com/ch/en/8013419~p6786)
 - [IMPA catalogue: manual lifeboat RO desalinator](https://impa-catalogue.shipserv.com/33-safety-equipment/lifeboat-liferaft-accessories/reverse-osmosis-desalinator/desalinator-reverse-osmosis-manually-powered-for-lifeboat)
+- [Katadyn Survivor 06 technical data sheet](https://toplicht.imgbolt.de/media/1b/22/1d/1731626228/3441-006-TDS-EN.pdf): 0.89 L/h, 55 bar, 40 strokes/min, 98.4% average rejection
+- [Katadyn Survivor 35 technical data sheet](https://toplicht.imgbolt.de/media/f1/f4/89/1731626230/3441-035-TDS-EN.pdf): 4.5 L/h, 30 strokes/min

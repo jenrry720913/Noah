@@ -11,6 +11,7 @@ Goal: a small hand-pumped reverse osmosis purifier for 1 to 4 survivors in a lif
 - Daily target 2 L of fresh water per person.
 - Keep the device small; fresh water is collected straight into a bottle.
 - Used on a soft liferaft floor: pumped by hand or lap-held, never braced against the ground.
+- Feasibility (2026-12-17): energy-recovery piston required; P1 lever about 6:1 for 40 N or less at the grip; fresh water about 600 mg/L typical.
 - 0.2 µm bacteria filter on the fresh-water outlet is the design standard.
 - Design must handle salt build-up: crossflow at ~10% recovery, fresh-water flush valve, pressure warning pin.
 
