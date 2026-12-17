@@ -15,17 +15,17 @@ a{color:#9fd3ff}a:hover{color:#fff}
 .mono{font-family:'IBM Plex Mono',monospace}
 </style>
 </helmet>
-<div style="width: 1600px; height: 1360px; box-sizing: border-box; padding: 36px 40px; background: #0E3A63; color: #EAF3FB; font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(234,243,251,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,243,251,0.06) 1px, transparent 1px); background-size: 20px 20px">
-<div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #EAF3FB; padding-bottom: 12px">
+<div style="width: 100%; min-height: 100vh; box-sizing: border-box; padding: 24px clamp(14px, 3vw, 40px) 40px; background: #0E3A63; color: #EAF3FB; font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; gap: 16px; background-image: linear-gradient(rgba(234,243,251,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,243,251,0.06) 1px, transparent 1px); background-size: 20px 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #EAF3FB; padding-bottom: 12px">
 <div>
-<h1 style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: 0.5px">Noah P0: hand-pump seawater purifier</h1>
+<h1 style="margin: 0; font-size: clamp(22px, 4vw, 34px); font-weight: 700; letter-spacing: 0.5px">Noah P0: hand-pump seawater purifier</h1>
 <p class="mono" style="margin: 6px 0 0; font-size: 14px; color: #B9D3EA">Section view, side. 1 to 4 survivors, 2 L per person per day, about 1 L/h. Not to scale where noted.</p>
 </div>
 <div class="mono" style="font-size: 13px; color: #B9D3EA; text-align: right">DWG NOAH-P0-001 · Rev A · 2026-12-13</div>
 </div>
-<div style="display: flex; gap: 32px; flex-grow: 1; min-height: 0">
-<div style="width: 1000px; flex-shrink: 0">
-<svg role="img" aria-label="Side section view of the Noah hand-pump purifier showing lever, pump cylinder, membrane, 0.2 micron filter, hoses and flow paths" width="1000" height="760" viewBox="0 0 1000 760" style="display: block; font-family: 'IBM Plex Mono', monospace">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 32px; max-width: 1600px">
+<div style="flex: 999 1 600px; min-width: 0; max-width: 1000px">
+<svg role="img" aria-label="Side section view of the Noah hand-pump purifier showing lever, pump cylinder, membrane, 0.2 micron filter, hoses and flow paths" viewBox="0 0 1000 760" style="display: block; width: 100%; height: auto; font-family: 'IBM Plex Mono', monospace">
 <path d="M0 650 q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#7FD3FF" stroke-width="2"></path>
 <text x="300" y="680" fill="#7FD3FF" font-size="14">SEA</text>
 <text x="400" y="160" fill="#F28C28" font-size="12">P1 change: pivot moves next to the piston for a 6:1 lever, 40 N or less at the grip</text>
@@ -121,7 +121,7 @@ a{color:#9fd3ff}a:hover{color:#fff}
 </g>
 </svg>
 </div>
-<div style="flex-grow: 1; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <div>
 <h2 style="margin: 0 0 8px; font-size: 18px; font-weight: 700; letter-spacing: 1px">PARTS</h2>
 <table class="mono" style="width: 100%; border-collapse: collapse; font-size: 12.5px; line-height: 1.35">
@@ -176,7 +176,7 @@ a{color:#9fd3ff}a:hover{color:#fff}
 </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":1360}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1400}}'>
 class Component extends DCLogic {
 renderVals() {
 return {};
