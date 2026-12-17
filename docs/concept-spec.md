@@ -40,13 +40,19 @@ Each person pumps about the same time whatever the group size, so a lone survivo
 
 Noah is a hand-pumped reverse osmosis (RO) unit with energy recovery, so most of the pumping effort is reused instead of lost with the brine. Every design choice assumes the user is cold, dehydrated, seasick or injured, and may be alone.
 
+Noah is used on the soft, moving floor of a liferaft, so nothing in the design pushes against the ground. The lever pivots on the unit’s own body and pulls toward a fixed body handle, so the pumping force is held entirely in the user’s hands, arms or lap. Three holds are supported:
+
+1. **Two hands:** one hand on the body handle, one on the lever grip.
+2. **Lap-held:** the unit is strapped to the thigh with a quick-release strap, and both hands work the lever.
+3. **Shared:** one person holds the unit steady while another pumps, so tired survivors can take turns **\[GUESS\]**.
+
 | Survivor condition | Effect on pumping | Design response |
 | --- | --- | --- |
 | Cold, early hypothermia | Stiff fingers, weak grip | Large handle usable with gloves; low peak force, about 100 N or less **\[GUESS\]** |
 | Dehydration and seasickness | Low stamina, nausea | Short sessions pay off: 10 minutes gives about 170 mL at 1 L/h; no long pressure build-up before water flows **\[GUESS\]** |
-| Injured arm or hand | One usable limb | Works one-handed, or braced with a knee or foot |
+| Injured arm or hand | One usable limb | Body handle in one hand, lever in the other; or clamp the unit on the lap with the thigh strap and pump with the good arm |
 | Shock, fatigue, confusion | Mistakes in setup | 3 steps or fewer from bag to water; parts cannot be fitted wrong; picture card **\[GUESS\]** |
-| Cramped, moving raft | No stable surface | Works sitting or lying, in any position; tethered to the raft |
+| Cramped, moving raft | No stable surface | Never braced on the floor: a raft floor is soft and moves. Pumping forces close inside the unit, between lever and body handle, so it works held in the hands or on the lap, sitting or lying; tethered to the raft |
 | Darkness | Cannot see controls | Glow-in-the-dark marks on handle, intake and outlet **\[GUESS\]** |
 
 Pump effort targets to test with real users:
