@@ -194,6 +194,57 @@ Salt build-up on the membrane is handled by crossflow at about 10% recovery and 
 
 Next proof step: a bench test of one membrane and a differential piston at 55 bar, measuring force, output and salt at 10 and 25 °C **\[GUESS\]**.
 
+## P1 pump: batch pump-and-lock cycle
+
+The P1 pump works in batches: the survivor pumps up a charge, locks it, rests while about 60 mL of fresh water flows into the bottle, then dumps the salty brine by hand and starts again. This works and may use less energy than the continuous P0 pump, but it needs a spring to hold the pressure, and it makes about 0.5 L/h instead of 1 L/h **\[GUESS\]**.
+
+### Why a spring is needed
+
+Water barely compresses, so a pump that is only locked loses its pressure after about 0.25 mL of water leaves a 200 mL chamber. Waiting would not help. P1 therefore pumps into a **spring-loaded pressure chamber**: the spring keeps pushing on the seawater while fresh water leaves, so pressure only falls slowly, from about 65 to about 45 bar over one batch **\[GUESS\]**.
+
+### The cycle
+
+1. **Fill:** open the intake; about 300 mL of seawater enters the pressure chamber **\[GUESS\]**.
+2. **Pump and lock:** close the intake and pump the lever until the gauge reaches the green band (about 65 bar). A check valve locks the pressure in; the lever can be let go.
+3. **Wait and collect:** the spring pushes seawater through the membrane. Fresh water passes the salt indicator and the 0.2 µm filter into the bottle. The gauge needle falls as the batch gets saltier.
+4. **Lock and dump:** when the needle reaches the red line (about 45 bar), flip the spring lock so the spring stops pushing, then open the brine dump valve. About 240 mL of concentrated brine drains to the sea and sweeps salt off the membrane.
+5. **Repeat:** close the dump valve, release the spring lock, and refill.
+
+### New and changed parts
+
+| Part | Job |
+| --- | --- |
+| Spring-loaded pressure chamber (disc-spring stack) | Stores the pumping energy and keeps the membrane pressurised while the user rests |
+| Spring lock (latch lever) | Holds the spring back so the brine can be dumped without wasting stored energy |
+| Brine dump valve (quarter-turn, orange) | Drains the salty batch to the sea by hand |
+| Pressure gauge, 0 to 100 bar, green band 45 to 65 bar | Shows when to stop pumping and when to dump |
+| Check valve on the pump outlet | Locks the pressure in after pumping |
+| Energy-recovery piston | No longer needed, which makes the pump simpler |
+
+### Numbers per batch
+
+| Item | Value **\[GUESS\]** |
+| --- | --- |
+| Fresh water per batch | 60 mL (20% of the 300 mL charge) |
+| Brine dumped per batch | 240 mL, so about 4 L of seawater per 1 L of fresh water (P0: 10 L) |
+| Energy stored in the spring | about 330 J (60 mL at 55 bar average) |
+| Pumping to charge | about 100 strokes, about 2.5 min at 40 per minute |
+| Peak hand force at 65 bar | about 45 N with a 6:1 lever and a 0.3 cm² pump piston, including about 40% friction |
+| Flow time (resting) | about 4 min |
+| Dump and refill | about 1 min |
+| Whole cycle | about 7.5 min, so about 0.5 L/h |
+| Energy per litre | about 6 to 8 kJ, against 11 to 22 kJ for P0 |
+
+### Trade-offs
+
+- **Output falls to about 0.5 L/h.** 2 L per person takes about 4 hours of cycles a day, of which about 1.3 hours is pumping. One unit cannot give 4 people 8 L in 8 hours; it covers 2 people. Options: one unit per 2 people, or a bigger membrane and spring.
+- **The spring adds weight.** A disc-spring stack storing 330 J may weigh about 0.5 to 1 kg (approximate), so the unit likely ends up at about 1.5 to 2 kg, over the 1 kg target. A gas spring is lighter but can lose pressure over 5 years in storage.
+- **Pressure must hold for about 5 minutes.** A leak of even 1 mL per minute at the valves or seals would cost about a quarter of each batch.
+- **Peak hand force does not drop.** The last strokes still have to reach about 65 bar. The gain is rest between charges, not a lighter stroke.
+- **Salt is handled better.** Every batch ends with a dump and a rinse, so salt cannot build up on the membrane between flushes.
+
+**Decision needed:** keep the batch design and accept about 0.5 L/h and about 1.5 to 2 kg, or keep the continuous P0 pump for groups of 3 to 4.
+
 ## SOLAS and LSA Code rules
 
 Under SOLAS Chapter III, the IMO's LSA Code lets a manually powered reverse osmosis desalinator replace part of the stored water, as long as it makes that amount within 2 days. To be sold for ships, Noah needs type approval from a flag state, such as the US Coast Guard approval the Katadyn Survivor 06 holds.

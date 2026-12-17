@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Noah P1 batch pump-and-lock blueprint</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#9fd3ff}a:hover{color:#fff}
+.mono{font-family:'IBM Plex Mono',monospace}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; box-sizing: border-box; padding: 24px clamp(14px, 3vw, 40px) 40px; background: #0E3A63; color: #EAF3FB; font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; gap: 18px; background-image: linear-gradient(rgba(234,243,251,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,243,251,0.06) 1px, transparent 1px); background-size: 20px 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #EAF3FB; padding-bottom: 12px">
+<div>
+<h1 style="margin: 0; font-size: clamp(22px, 4vw, 34px); font-weight: 700; letter-spacing: 0.5px">Noah P1: batch pump-and-lock</h1>
+<p class="mono" style="margin: 6px 0 0; font-size: 14px; color: #B9D3EA">Pump, lock, rest while water flows, dump the salt by hand, repeat. Schematic, not to scale.</p>
+</div>
+<div class="mono" style="font-size: 13px; color: #B9D3EA; text-align: right">DWG NOAH-P1-001 · Rev A · 2026-12-17 · <a href="Main.dc.html">P0 continuous design</a></div>
+</div>
+<div style="max-width: 1000px; width: 100%">
+<svg role="img" aria-label="Schematic of the batch pump: lever and pump piston, check valve, spring-loaded pressure chamber with spring lock and gauge, membrane, brine dump valve, salt indicator, 0.2 micron filter and bottle" viewBox="0 0 1000 600" style="display: block; width: 100%; height: auto; font-family: 'IBM Plex Mono', monospace">
+<path d="M0 540 q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#7FD3FF" stroke-width="2"></path>
+<text x="330" y="572" fill="#7FD3FF" font-size="14">SEA</text>
+<line x1="240" y1="180" x2="40" y2="110" stroke="#F28C28" stroke-width="8" stroke-linecap="round"></line>
+<line x1="40" y1="110" x2="110" y2="134" stroke="#F28C28" stroke-width="22" stroke-linecap="round"></line>
+<circle cx="240" cy="180" r="9" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2.5"></circle>
+<line x1="200" y1="166" x2="200" y2="232" stroke="#EAF3FB" stroke-width="5"></line>
+<circle cx="200" cy="166" r="6" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2"></circle>
+<rect x="175" y="200" width="50" height="120" rx="5" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<rect x="180" y="232" width="40" height="14" fill="#EAF3FB" opacity="0.85"></rect>
+<path d="M175 300 H150 C 110 300, 90 400, 90 530" fill="none" stroke="#7FD3FF" stroke-width="5"></path>
+<ellipse cx="90" cy="538" rx="32" ry="11" fill="#0E3A63" stroke="#7FD3FF" stroke-width="2.5"></ellipse>
+<path d="M225 260 H300" stroke="#7FD3FF" stroke-width="3" stroke-dasharray="7 4"></path>
+<path d="M252 248 L252 272 L272 260 Z" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2"></path>
+<line x1="274" y1="246" x2="274" y2="274" stroke="#EAF3FB" stroke-width="3"></line>
+<rect x="300" y="200" width="320" height="120" rx="10" fill="rgba(127,211,255,0.10)" stroke="#EAF3FB" stroke-width="2.5"></rect>
+<rect x="560" y="206" width="16" height="108" fill="#EAF3FB" opacity="0.85"></rect>
+<rect x="576" y="215" width="134" height="90" rx="6" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<path d="M576 260 l10 -30 l12 60 l12 -60 l12 60 l12 -60 l12 60 l12 -60 l12 60 l12 -60 l12 60 l10 -30" fill="none" stroke="#EAF3FB" stroke-width="2"></path>
+<line x1="690" y1="215" x2="690" y2="186" stroke="#EAF3FB" stroke-width="4"></line>
+<line x1="690" y1="186" x2="760" y2="160" stroke="#F28C28" stroke-width="7" stroke-linecap="round"></line>
+<circle cx="690" cy="186" r="6" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2"></circle>
+<line x1="440" y1="200" x2="440" y2="164" stroke="#EAF3FB" stroke-width="3"></line>
+<circle cx="440" cy="128" r="36" fill="#0E3A63" stroke="#EAF3FB" stroke-width="2.5"></circle>
+<path d="M 414.5 153.5 A 36 36 0 0 1 404 128" fill="none" stroke="#F28C28" stroke-width="5"></path>
+<path d="M 404 128 A 36 36 0 0 1 440 92" fill="none" stroke="#5FD38A" stroke-width="5"></path>
+<line x1="440" y1="128" x2="420" y2="106" stroke="#FFFFFF" stroke-width="2.5"></line>
+<text x="440" y="148" fill="#B9D3EA" font-size="10" text-anchor="middle">bar</text>
+<path d="M460 320 V380" stroke="#7FD3FF" stroke-width="3" stroke-dasharray="7 4"></path>
+<rect x="320" y="380" width="300" height="60" rx="10" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<path d="M340 388 l25 44 M380 388 l25 44 M420 388 l25 44 M460 388 l25 44 M500 388 l25 44 M540 388 l25 44 M580 388 l25 44" stroke="#EAF3FB" stroke-width="1" opacity="0.4"></path>
+<path d="M320 410 H262" stroke="#F28C28" stroke-width="3" stroke-dasharray="7 4"></path>
+<path d="M262 398 L262 422 L238 410 Z M214 398 L214 422 L238 410 Z" fill="#0E3A63" stroke="#F28C28" stroke-width="2"></path>
+<line x1="238" y1="410" x2="238" y2="384" stroke="#F28C28" stroke-width="5" stroke-linecap="round"></line>
+<path d="M214 410 C 190 410, 200 470, 200 560" fill="none" stroke="#F28C28" stroke-width="4" stroke-dasharray="7 4"></path>
+<path d="M480 440 V480 H560" fill="none" stroke="#FFFFFF" stroke-width="3"></path>
+<circle cx="520" cy="480" r="12" fill="#0E3A63" stroke="#FFFFFF" stroke-width="2.5"></circle>
+<circle cx="520" cy="480" r="4.5" fill="#7FD3FF"></circle>
+<rect x="560" y="460" width="90" height="40" rx="8" fill="none" stroke="#EAF3FB" stroke-width="2"></rect>
+<path d="M575 466 v28 M590 466 v28 M605 466 v28 M620 466 v28 M635 466 v28" stroke="#EAF3FB" stroke-width="1" opacity="0.5"></path>
+<path d="M650 480 H840 V500" fill="none" stroke="#FFFFFF" stroke-width="3"></path>
+<path d="M830 500 V512 C830 522 810 524 810 536 V600 H870 V536 C870 524 850 522 850 512 V500 Z" fill="none" stroke="#EAF3FB" stroke-width="2"></path>
+<path d="M810 550 h10 M810 568 h10 M810 586 h10" stroke="#EAF3FB" stroke-width="1.5"></path>
+<g font-size="14" font-weight="600" text-anchor="middle">
+<circle cx="40" cy="78" r="15" fill="#EAF3FB"></circle><text x="40" y="83" fill="#0E3A63">1</text>
+<circle cx="150" cy="232" r="15" fill="#EAF3FB"></circle><text x="150" y="237" fill="#0E3A63">2</text>
+<circle cx="262" cy="226" r="15" fill="#EAF3FB"></circle><text x="262" y="231" fill="#0E3A63">3</text>
+<circle cx="350" cy="350" r="15" fill="#EAF3FB"></circle><text x="350" y="355" fill="#0E3A63">4</text>
+<circle cx="790" cy="150" r="15" fill="#EAF3FB"></circle><text x="790" y="155" fill="#0E3A63">5</text>
+<circle cx="500" cy="96" r="15" fill="#EAF3FB"></circle><text x="500" y="101" fill="#0E3A63">6</text>
+<circle cx="660" cy="410" r="15" fill="#EAF3FB"></circle><text x="660" y="415" fill="#0E3A63">7</text>
+<circle cx="238" cy="356" r="15" fill="#EAF3FB"></circle><text x="238" y="361" fill="#0E3A63">8</text>
+<circle cx="520" cy="514" r="15" fill="#EAF3FB"></circle><text x="520" y="519" fill="#0E3A63">9</text>
+<circle cx="605" cy="530" r="15" fill="#EAF3FB"></circle><text x="605" y="535" fill="#0E3A63">10</text>
+<circle cx="910" cy="560" r="15" fill="#EAF3FB"></circle><text x="910" y="565" fill="#0E3A63">11</text>
+<circle cx="140" cy="560" r="15" fill="#EAF3FB"></circle><text x="140" y="565" fill="#0E3A63">12</text>
+</g>
+<g font-size="12">
+<line x1="700" y1="30" x2="736" y2="30" stroke="#7FD3FF" stroke-width="4"></line><text x="746" y="34" fill="#EAF3FB">Seawater in</text>
+<line x1="700" y1="52" x2="736" y2="52" stroke="#7FD3FF" stroke-width="3" stroke-dasharray="7 4"></line><text x="746" y="56" fill="#EAF3FB">Pressurised seawater</text>
+<line x1="700" y1="74" x2="736" y2="74" stroke="#F28C28" stroke-width="3" stroke-dasharray="7 4"></line><text x="746" y="78" fill="#EAF3FB">Brine dump</text>
+<line x1="700" y1="96" x2="736" y2="96" stroke="#FFFFFF" stroke-width="3"></line><text x="746" y="100" fill="#EAF3FB">Fresh water</text>
+</g>
+</svg>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; max-width: 1600px">
+<div style="flex: 1 1 220px; border: 1.5px solid #EAF3FB; padding: 12px 14px">
+<div class="mono" style="font-size: 12px; color: #B9D3EA">STEP 1</div>
+<h2 style="margin: 4px 0 6px; font-size: 18px">Fill</h2>
+<p class="mono" style="margin: 0; font-size: 12.5px; line-height: 1.45">Open the intake; about 300 mL of seawater enters chamber 4.</p>
+</div>
+<div style="flex: 1 1 220px; border: 1.5px solid #EAF3FB; padding: 12px 14px">
+<div class="mono" style="font-size: 12px; color: #B9D3EA">STEP 2</div>
+<h2 style="margin: 4px 0 6px; font-size: 18px">Pump and lock</h2>
+<p class="mono" style="margin: 0; font-size: 12.5px; line-height: 1.45">Pump lever 1 about 100 strokes (2.5 min) until gauge 6 is at the top of the green band, about 65 bar. Check valve 3 locks it in; let go.</p>
+</div>
+<div style="flex: 1 1 220px; border: 1.5px solid #EAF3FB; padding: 12px 14px">
+<div class="mono" style="font-size: 12px; color: #B9D3EA">STEP 3</div>
+<h2 style="margin: 4px 0 6px; font-size: 18px">Rest and collect</h2>
+<p class="mono" style="margin: 0; font-size: 12.5px; line-height: 1.45">The spring pushes seawater through membrane 7. About 60 mL of fresh water passes indicator 9 and filter 10 into bottle 11 in about 4 min.</p>
+</div>
+<div style="flex: 1 1 220px; border: 1.5px solid #F28C28; padding: 12px 14px">
+<div class="mono" style="font-size: 12px; color: #F28C28">STEP 4</div>
+<h2 style="margin: 4px 0 6px; font-size: 18px">Lock and dump salt</h2>
+<p class="mono" style="margin: 0; font-size: 12.5px; line-height: 1.45">At the red line (about 45 bar), flip spring lock 5, then open dump valve 8. About 240 mL of brine drains to the sea and rinses the membrane.</p>
+</div>
+<div style="flex: 1 1 220px; border: 1.5px solid #EAF3FB; padding: 12px 14px">
+<div class="mono" style="font-size: 12px; color: #B9D3EA">STEP 5</div>
+<h2 style="margin: 4px 0 6px; font-size: 18px">Repeat</h2>
+<p class="mono" style="margin: 0; font-size: 12.5px; line-height: 1.45">Close valve 8, release lock 5, refill. One cycle is about 7.5 min.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 32px; max-width: 1600px">
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-size: 18px; letter-spacing: 1px">PARTS</h2>
+<ol class="mono" style="margin: 0; padding-left: 26px; font-size: 12.5px; line-height: 1.5">
+<li>Lever and glove-size grip, about 6:1 ratio</li>
+<li>Pump piston, 0.3 cm², about 0.6 mL per stroke</li>
+<li>Check valve: locks the pressure in</li>
+<li>Spring-loaded pressure chamber, about 300 mL, disc-spring stack</li>
+<li>Spring lock latch, orange</li>
+<li>Pressure gauge 0–100 bar, green band 45–65 bar, red line 45</li>
+<li>RO membrane, about 0.07 m²</li>
+<li>Brine dump valve, quarter-turn, orange</li>
+<li>Salt indicator</li>
+<li>0.2 µm bacteria filter (standard)</li>
+<li>Drinking bottle, 1 L, marked every 100 mL</li>
+<li>Floating intake pre-filter</li>
+</ol>
+</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-size: 18px; letter-spacing: 1px">PER BATCH (estimates)</h2>
+<div class="mono" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; font-size: 12.5px">
+<div>Fresh water</div><div>60 mL</div>
+<div>Brine dumped</div><div>240 mL</div>
+<div>Spring energy</div><div>about 330 J</div>
+<div>Peak hand force</div><div>about 45 N</div>
+<div>Cycle time</div><div>about 7.5 min</div>
+<div>Output</div><div>about 0.5 L/h</div>
+<div>Energy per litre</div><div>6–8 kJ (P0: 11–22)</div>
+</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; border: 1.5px solid #F28C28; padding: 12px 14px">
+<h2 style="margin: 0 0 8px; font-size: 18px; letter-spacing: 1px; color: #F28C28">TRADE-OFFS</h2>
+<ul class="mono" style="margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.5; display: flex; flex-direction: column; gap: 4px">
+<li>Half the output of P0: one unit serves 2 people at 2 L each in 8 h, not 4.</li>
+<li>The spring may add 0.5–1 kg, so about 1.5–2 kg in total.</li>
+<li>Valves and seals must hold 65 bar for 5 min; a 1 mL/min leak costs a quarter of each batch.</li>
+<li>Peak stroke force stays about the same; the gain is rest between charges and less energy per litre.</li>
+<li>Salt is dumped every batch, so it cannot build up on the membrane.</li>
+</ul>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
