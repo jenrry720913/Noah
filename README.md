@@ -13,6 +13,7 @@ Goal: a small hand-pumped reverse osmosis purifier for 1 to 4 survivors in a lif
 - Used on a soft liferaft floor: pumped by hand or lap-held, never braced against the ground.
 - P1 (2026-12-17): batch pump-and-lock cycle with spring-loaded chamber, spring lock, gauge and manual brine dump; about 0.5 L/h. Choice between P1 batch and P0 continuous is still open.
 - Feasibility (2026-12-17): continuous pump needs an energy-recovery piston and about a 6:1 lever for 40 N or less at the grip; seawater RO needs about 55 bar; fresh water target 600 mg/L typical, 1,000 mg/L worst case.
+- Material cost (2026-12-17): parts about $1,400 (P0) and $1,500–1,650 (P1) for a prototype; about $70 and $95–110 at volume. P1 pressure store: gas accumulator, not disc springs.
 - 0.2 µm bacteria filter on the fresh-water outlet is the design standard.
 - Design must handle salt build-up: crossflow at ~10% recovery, fresh-water flush valve, pressure warning pin.
 

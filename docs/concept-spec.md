@@ -214,7 +214,7 @@ Water barely compresses, so a pump that is only locked loses its pressure after 
 
 | Part | Job |
 | --- | --- |
-| Spring-loaded pressure chamber (disc-spring stack) | Stores the pumping energy and keeps the membrane pressurised while the user rests |
+| Spring-loaded pressure chamber (gas accumulator preferred; disc springs too heavy) | Stores the pumping energy and keeps the membrane pressurised while the user rests |
 | Spring lock (latch lever) | Holds the spring back so the brine can be dumped without wasting stored energy |
 | Brine dump valve (quarter-turn, orange) | Drains the salty batch to the sea by hand |
 | Pressure gauge, 0 to 100 bar, green band 45 to 65 bar | Shows when to stop pumping and when to dump |
@@ -238,12 +238,38 @@ Water barely compresses, so a pump that is only locked loses its pressure after 
 ### Trade-offs
 
 - **Output falls to about 0.5 L/h.** 2 L per person takes about 4 hours of cycles a day, of which about 1.3 hours is pumping. One unit cannot give 4 people 8 L in 8 hours; it covers 2 people. Options: one unit per 2 people, or a bigger membrane and spring.
-- **The spring adds weight.** A disc-spring stack storing 330 J may weigh about 0.5 to 1 kg (approximate), so the unit likely ends up at about 1.5 to 2 kg, over the 1 kg target. A gas spring is lighter but can lose pressure over 5 years in storage.
+- **The spring adds weight.** A disc-spring stack storing 330 J would weigh about 2 kg (see Material cost). A gas accumulator of about 0.22 L is lighter but can lose pressure over 5 years in storage, so the unit likely ends up at about 1.5 to 2 kg, over the 1 kg target.
 - **Pressure must hold for about 5 minutes.** A leak of even 1 mL per minute at the valves or seals would cost about a quarter of each batch.
 - **Peak hand force does not drop.** The last strokes still have to reach about 65 bar. The gain is rest between charges, not a lighter stroke.
 - **Salt is handled better.** Every batch ends with a dump and a rinse, so salt cannot build up on the membrane between flushes.
 
 **Decision needed:** keep the batch design and accept about 0.5 L/h and about 1.5 to 2 kg, or keep the continuous P0 pump for groups of 3 to 4.
+
+## Material cost: P0 continuous vs P1 batch
+
+A one-off prototype of either model costs about US$1,400 to 1,600 in parts. At volume (about 10,000 units) the parts cost about $70 for P0 and $100 for P1, plus tooling and assembly. For comparison, the Katadyn Survivor 06 sells for [$1,700](https://defender.com/en_us/katadyn-survivor-06-ls-1-res-compact-emergency-desalinator-8021278) and its replacement membrane kit for [$490](https://reach.dog/shop/noreast-marine-systems/products/membrane-replacement-kit-for-survivor-06-ls). Prices are in US$ as of 2026-12-17. A figure with a link is a supplier price; every other figure is an estimate **\[GUESS\]**.
+
+| Part | P0 prototype | P0 volume | P1 prototype | P1 volume | Basis |
+| --- | --- | --- | --- | --- | --- |
+| RO membrane, about 0.07 m² | $130–160 | $10–15 | $130–160 | $10–15 | 305 × 305 mm FilmTec flat sheet: [$127](https://www.sterlitech.com/reverse-osmosis-ro-membrane) to [$158](https://zoro.com/sterlitech-dow-filmtec-flat-sheet-membrane-xle-pa-tfc-ro-305-x-305mm-1pk-ymxle3001/i/G1867401) (brackish grade; seawater grade to quote) |
+| Membrane housing, 70 bar | $80 | $6 | $80 | $6 | Estimate |
+| Pump piston, cylinder, seals | $300 (energy-recovery piston) | $15 | $100 (simple piston) | $6 | Estimate |
+| Check valves, 100 bar or more | $160 (2) | $4 | $160 (2) | $4 | Estimate; a 500 psi steel check valve is [$42.69](https://www.zoro.com/zoro-select-14-fnpt-x-mnpt-stainless-steel-piston-spring-check-valve-chk-sst-410-4f4m-b/i/G3456966/) but too weak; 3,000 psi types are [listed](https://www.mcmaster.com/product/1874N1/) |
+| Pressure store | none | none | $150–300 | $25–40 | See below |
+| Spring lock | none | none | $40 | $2 | Estimate |
+| Flush or brine dump valve | $60 | $3 | $70 | $4 | Estimate |
+| Pressure pin (P0) or gauge 0–100 bar (P1) | $20 | $2 | about $86 | $6 | WIKA 40 mm 100 bar gauge [£67.56](https://uk.rs-online.com/web/p/pressure-gauges/2228107) (about $86) |
+| 0.2 µm bacteria filter | $20 | $5 | $20 | $5 | Estimate for a small capsule; a large lab capsule is [$266](https://www.sterlitech.com/polypropylene-capsule-filter-cpp0259rr) |
+| Salt indicator | $15 | $2 | $15 | $2 | Estimate |
+| Body (CNC prototype, moulded at volume) | $500 | $10 | $500 | $10 | Estimate; moulds about $50,000–150,000 extra |
+| Lever, body handle, thigh strap | $60 | $5 | $60 | $5 | Estimate |
+| Hoses, pre-filter float, fittings | $50 | $5 | $50 | $5 | Estimate |
+| 1 L marked bottle | $8 | $1.50 | $8 | $1.50 | Estimate |
+| **Total parts** | **about $1,400** | **about $70** | **about $1,500–1,650** | **about $95–110** |  |
+
+**The P1 pressure store is heavier than first thought.** A disc spring of 25 mm stores only about 0.6 J (estimate), so 330 J needs about 550 discs. That would cost about $300 at [$0.54 each](https://www.zoro.com/disc-springs-aheavy-25x122x15mm-pk25-m363002620015/i/G2647289/) and weigh about 2 kg. A gas (diaphragm) accumulator is the better choice: it needs about 0.22 L of gas to deliver 60 mL between 65 and 45 bar. Off-the-shelf steel accumulators weigh 0.7 kg for only [0.075 L](https://shop.hansa-flex.de/en_GB/hydraulic-components/pressure-accumulators/diaphragm-accumulator/hk-olm-0-075-250-a/p/HKOLM0-075250A), because they are rated to 250 bar, so a custom 70 bar composite accumulator is needed to save weight.
+
+**Verdict:** the parts cost almost the same for both prototypes. At volume, P1 costs about $30 more, mostly for the pressure store and gauge. P0’s expensive part is the energy-recovery piston; P1’s is the pressure store. Neither cost includes assembly, pressure testing, certification or packaging.
 
 ## SOLAS and LSA Code rules
 
