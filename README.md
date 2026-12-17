@@ -12,7 +12,7 @@ Goal: a small hand-pumped reverse osmosis purifier for 1 to 4 survivors in a lif
 - Keep the device small; fresh water is collected straight into a bottle.
 - Used on a soft liferaft floor: pumped by hand or lap-held, never braced against the ground.
 - P1 (2026-12-17): batch pump-and-lock cycle with spring-loaded chamber, spring lock, gauge and manual brine dump; about 0.5 L/h. Choice between P1 batch and P0 continuous is still open.
-- Feasibility (2026-12-17): energy-recovery piston required; P1 lever about 6:1 for 40 N or less at the grip; seawater RO needs about 55 bar; fresh water target 600 mg/L typical, 1,000 mg/L worst case.
+- Feasibility (2026-12-17): continuous pump needs an energy-recovery piston and about a 6:1 lever for 40 N or less at the grip; seawater RO needs about 55 bar; fresh water target 600 mg/L typical, 1,000 mg/L worst case.
 - 0.2 µm bacteria filter on the fresh-water outlet is the design standard.
 - Design must handle salt build-up: crossflow at ~10% recovery, fresh-water flush valve, pressure warning pin.
 
