@@ -271,6 +271,84 @@ A one-off prototype of either model costs about US$1,400 to 1,600 in parts. At v
 
 **Verdict:** the parts cost almost the same for both prototypes. At volume, P1 costs about $30 more, mostly for the pressure store and gauge. P0’s expensive part is the energy-recovery piston; P1’s is the pressure store. Neither cost includes assembly, pressure testing, certification or packaging.
 
+## P2: pushed to the limit
+
+P2 is the best Noah that current materials allow. It has a titanium and ceramic pressure core, a high-rejection seawater membrane, no steel, brass or aluminium in contact with water, and spares and a second barrier for every part whose failure would stop water. It targets 0.8 kg and about 180 × 70 × 55 mm **\[GUESS\]**, against the Survivor 06’s 1.13 kg at 0.89 L/h. The parts cost rises to about $3,000 to 5,000 for a prototype and $120 to 180 at volume **\[GUESS\]**.
+
+P2 uses the continuous energy-recovery pump (P0 layout), because it is the smallest and lightest and has the fewest valves. The batch option (P1) would add about 0.5 to 1 kg for its pressure store, plus a gauge and two more valves that can fail. If you choose P1, the same materials and failure review below still apply.
+
+### Materials
+
+| Part | P2 material | Why |
+| --- | --- | --- |
+| Pump cylinder, membrane end caps, high-pressure passages | Titanium Grade 5, machined from solid | Does not corrode in seawater and weighs about 45% less than steel for the same size while matching the strength of many steels. Parker’s Village Marine watermaker pumps use a [solid titanium manifold](https://ph.parker.com/us/en/parker-village-marine-titan-high-pressure-water-pump-series1) for this reason |
+| Piston (plunger) | Zirconia ceramic | Hard, smooth and corrosion-proof, so seals last longer. The same pumps use [ceramic plungers](https://ph.parker.com/us/en/parker-village-marine-titan-high-pressure-water-pump-series1) |
+| Dynamic seals | Filled PTFE or UHMW-PE lip seals with EPDM energisers **\[GUESS\]** | Low friction, which lowers hand force; no swelling in seawater |
+| Check valves | Zirconia balls on titanium seats | Will not corrode or stick with salt crystals the way steel balls can **\[GUESS\]** |
+| Membrane | High-rejection seawater polyamide, SW30XHR class, in a small factory-sealed spiral element | The full-size element is rated at [99.82% salt rejection and 93% boron rejection](https://epiint.evoqua.com/siteassets/documents/Imported-Assets/W2T822684/XHR440) at 55 bar |
+| Outer shell and body handle | Glass-fibre reinforced PA12, high-visibility orange | Impact-resistant at −30 °C, does not soak up water, cheap to mould **\[GUESS\]** |
+| Lever | Carbon-fibre reinforced PA, titanium pivot pin | Stiff and light, with no metal to corrode |
+| Fasteners | Titanium | No rust and no galvanic corrosion against the titanium core |
+| 0.2 µm filter | Hollow-fibre PES cartridge, click-in | Large surface area in a small size, so slow to clog **\[GUESS\]** |
+
+### Expected water quality
+
+The full-size SW30XHR element would give about 70 mg/L at 99.82%. A small hand-built element leaks more round its seals, so P2 plans for 99.0 to 99.5% **\[GUESS\]**. That gives about 190 to 370 mg/L, well inside the 600 mg/L target. At 93% boron rejection and about 4.5 mg/L of boron in seawater (approximate), boron stays near 0.3 mg/L, far under the WHO limit of 2.4 mg/L.
+
+### Strength targets **\[GUESS\]**
+
+- Pressure parts burst at 4 times the working pressure or more: at least 280 bar against 70 bar.
+- Relief valve opens at 80 bar so a jammed outlet cannot burst the unit.
+- Survives a 1.5 m drop onto a hard deck, packed and unpacked.
+- Sealed shell, watertight when submerged at 1 m.
+- Lever takes a 1,000 N abuse load without breaking.
+- Stores from −30 to +65 °C (LSA Code 1.2.2) and works in seawater from −1 to +30 °C.
+
+### Failure-mode review
+
+Every failure that would stop safe water has either a second barrier or a spare in the kit. The kit carries a spare membrane cartridge, a spare 0.2 µm cartridge, a spare seal kit and a spare pre-filter, adding about 150 g **\[GUESS\]**.
+
+| Failure | What the survivor sees | Prevention | Backup or redundancy |
+| --- | --- | --- | --- |
+| Membrane tear or seal bypass | Salty water | High-rejection membrane, factory-sealed element | Salt indicator warns; spare membrane cartridge, swapped by hand without tools |
+| Membrane fouled or scaled | Output falls, lever gets harder | Crossflow at about 10% recovery, pre-filter | Flush valve and pressure pin; spare membrane |
+| Membrane dried or frozen in storage | No output or salty water on first use | Sealed wet storage with preservative | Spare membrane, stored separately |
+| Piston seal leak | Pressure never builds | Ceramic plunger, low-friction seals | Spare seal kit, replaceable by hand |
+| Check valve stuck by sand or salt | No output | Ceramic balls, pre-filter, flush after use | Two outlet check valves in series, so one stuck open does not lose pressure |
+| Over-pressure (blocked outlet or frozen filter) | Burst risk | Burst strength 4 times working pressure | Relief valve at 80 bar |
+| Lever or pivot breaks | Cannot pump | Composite lever, titanium pin, 1,000 N abuse load | Spare pin in the kit **\[GUESS\]** |
+| 0.2 µm filter clogged | Slow or no flow | Only fresh water reaches it; drained after use | Spare cartridge. There is no bypass, so unfiltered water can never reach the bottle |
+| Intake hose kinked or lost | No feed | Kink-resistant spiral hose, tethered | Spare pre-filter; hose clips back on |
+| Corrosion | Parts seize or leak | No steel, brass or aluminium in the water path | None needed |
+| User mistake (drinks preservative, mixes seawater) | Illness | Picture card, colour-coded and keyed fittings | First-flush cup marked “do not drink” **\[GUESS\]** |
+
+### Cost of P2
+
+| Part | Prototype | Volume (about 10,000) |
+| --- | --- | --- |
+| Titanium cylinder, end caps, passages (5-axis machined) | $1,500–3,000 | $40–80 |
+| Zirconia plunger and ceramic check valves (3), relief valve | $300–500 | $10–20 |
+| High-rejection membrane element, custom small spiral, plus spare | $300–600 | $25–40 |
+| Seals, spare seal kit | $80 | $5 |
+| Composite shell, handle and lever (printed prototype, moulded at volume) | $400 | $12 |
+| 0.2 µm hollow-fibre cartridge, plus spare | $40 | $8 |
+| Salt indicator, pressure pin, flush valve | $100 | $8 |
+| Hoses, pre-filter, strap, bottle, spares pouch | $80 | $10 |
+| **Total parts** | **about $3,000–5,000** | **about $120–180** |
+
+All P2 costs are estimates **\[GUESS\]**. The titanium core is the biggest rise: P2 parts at volume cost about 2 to 2.5 times P0’s $70. The Survivor 06 sells for [$1,700](https://defender.com/en_us/katadyn-survivor-06-ls-1-res-compact-emergency-desalinator-8021278), which leaves room for P2’s price.
+
+### Must be bench-tested before P2 is trusted
+
+1. Burst test of the titanium core to 280 bar or more, and a 1,000-cycle pressure fatigue test.
+2. Seal life: 50,000 strokes at 55 to 70 bar with seawater and sand, measuring leakage and hand force.
+3. Salt and boron rejection of the small element at 10 and 25 °C, new and after 30 days of use.
+4. Hand force and fatigue with cold, gloved and one-handed volunteers, target 40 N or less at the grip.
+5. Storage: membrane and seals aged to simulate 5 years, then cycled from −30 to +65 °C, then run.
+6. Drop from 1.5 m, 1 m submersion, and 1,000 N abuse load on the lever.
+7. Fouling: run on real coastal seawater with plankton and oil until output halves, then flush and measure recovery.
+8. Bacteria challenge of the 0.2 µm filter, and a check that no path lets water bypass it.
+
 ## SOLAS and LSA Code rules
 
 Under SOLAS Chapter III, the IMO's LSA Code lets a manually powered reverse osmosis desalinator replace part of the stored water, as long as it makes that amount within 2 days. To be sold for ships, Noah needs type approval from a flag state, such as the US Coast Guard approval the Katadyn Survivor 06 holds.
